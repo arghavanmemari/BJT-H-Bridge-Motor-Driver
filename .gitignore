@@ -1,0 +1,27 @@
+# Altium Designer generated, temporary, and backup files
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPCBStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.Dat
+*.ldb
+*.log
+*.bak
+*.tmp
+~*.SchDoc
+~*.PcbDoc
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
